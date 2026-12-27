@@ -1,19 +1,21 @@
 # egoraTonua
 
-Perfiles de sonido para iPhone, configurables por lugar. Guarda niveles de timbre, alertas y multimedia para perfiles como Casa, Trabajo y Calle, y los expone a Atajos mediante App Intents.
+[Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
-## Qué hace
+iPhonerako soinu-profilak, lekuaren arabera konfiguratzeko. Etxea, Lana eta Kalea bezalako profiletan tonua, alertak eta multimedia-mailak gordetzen ditu, eta Lasterbideetara eramaten ditu App Intents bidez.
 
-- Permite crear perfiles y ajustar niveles de timbre, alertas/sonidos del sistema y multimedia.
-- Guarda el perfil activo y ofrece acciones de Atajos para activarlo y obtener el nivel guardado de cada canal.
-- Ayuda a asociar perfiles con automatizaciones por ubicación, Wi‑Fi o Bluetooth, y con un modo Concentración.
+## Zer egiten du?
 
-Atajos aplica los cambios de volumen y activa Concentración. iOS no permite que la app cree esas automatizaciones directamente: hay que configurarlas y autorizarlas en Atajos.
+- Profilak sortu eta tonua, alertak/sistemako soinuak eta multimedia-mailak doitzeko aukera ematen du.
+- Profil aktiboa gordetzen du, eta Lasterbideetan hura aktibatzeko edo kanal bakoitzerako gordetako maila eskuratzeko ekintzak eskaintzen ditu.
+- Profilak kokapen, Wi‑Fi edo Bluetooth bidezko automatizazioekin eta Kontzentrazio modu batekin lotzen laguntzen du.
 
-## Abrir en Xcode
+Lasterbideak aplikazioak aplikatzen ditu bolumen-aldaketak eta Kontzentrazio modua. iOSek ez die aplikazioei automatizazio horiek zuzenean sortzen uzten; Lasterbideak aplikazioan konfiguratu eta baimendu behar dira.
 
-1. Instala [XcodeGen](https://github.com/yonaskolb/XcodeGen) si aún no lo tienes.
-2. Desde esta carpeta, ejecuta `xcodegen generate`.
-3. Abre `egoraTonua.xcodeproj`, selecciona el equipo de firma en **Signing & Capabilities** y ejecuta la app en un iPhone con iOS 17 o posterior.
+## Xcode-n irekitzea
 
-El icono de la app está en `Sources/Assets.xcassets/AppIcon.appiconset`.
+1. Instalatu [XcodeGen](https://github.com/yonaskolb/XcodeGen), oraindik ez baduzu.
+2. Karpeta honetatik, exekutatu `xcodegen generate`.
+3. Ireki `egoraTonua.xcodeproj`, hautatu sinadura-taldea **Signing & Capabilities** atalean eta exekutatu aplikazioa iOS 17 edo berriagoa duen iPhone batean.
+
+Aplikazioaren ikonoa `Sources/Assets.xcassets/AppIcon.appiconset` karpetan dago.
