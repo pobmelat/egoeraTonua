@@ -8,7 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		954A5471ECA402B5BD08A64B /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */; };
-		A9961767A66966A016D0CB0E /* EgoraTonuaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66490AF0FCF635532C734C5 /* EgoraTonuaApp.swift */; };
+		A9961767A66966A016D0CB0E /* EgoeraTonuaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */; };
 		E5D80B14B8F8564314768545 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81DCE41939D1E214885384CA /* HomeView.swift */; };
 		EB12A6764DBE80BF50D85797 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -16,16 +16,16 @@
 /* Begin PBXFileReference section */
 		3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
 		69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		77E3A8D12279215B00D33D0A /* egoraTonua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = egoraTonua.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		77E3A8D12279215B00D33D0A /* egoeraTonua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = egoeraTonua.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		81DCE41939D1E214885384CA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
-		F66490AF0FCF635532C734C5 /* EgoraTonuaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EgoraTonuaApp.swift; sourceTree = "<group>"; };
+		F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EgoeraTonuaApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
 		6483E838F5FE43263C36CAED /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				77E3A8D12279215B00D33D0A /* egoraTonua.app */,
+				77E3A8D12279215B00D33D0A /* egoeraTonua.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -34,7 +34,7 @@
 			isa = PBXGroup;
 			children = (
 				69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */,
-				F66490AF0FCF635532C734C5 /* EgoraTonuaApp.swift */,
+				F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */,
 				81DCE41939D1E214885384CA /* HomeView.swift */,
 				3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */,
 			);
@@ -52,9 +52,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		44BF886472C97463CEBB8CBC /* egoraTonua */ = {
+		44BF886472C97463CEBB8CBC /* egoeraTonua */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoraTonua" */;
+			buildConfigurationList = 9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoeraTonua" */;
 			buildPhases = (
 				C43BDBD47CC8E746072AFBA5 /* Sources */,
 				006BB0E515272B4C2FDA8750 /* Resources */,
@@ -63,11 +63,11 @@
 			);
 			dependencies = (
 			);
-			name = egoraTonua;
+			name = egoeraTonua;
 			packageProductDependencies = (
 			);
-			productName = egoraTonua;
-			productReference = 77E3A8D12279215B00D33D0A /* egoraTonua.app */;
+			productName = egoeraTonua;
+			productReference = 77E3A8D12279215B00D33D0A /* egoeraTonua.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -84,7 +84,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoraTonua" */;
+			buildConfigurationList = 76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoeraTonua" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -98,7 +98,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				44BF886472C97463CEBB8CBC /* egoraTonua */,
+				44BF886472C97463CEBB8CBC /* egoeraTonua */,
 			);
 		};
 /* End PBXProject section */
@@ -119,7 +119,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A9961767A66966A016D0CB0E /* EgoraTonuaApp.swift in Sources */,
+				A9961767A66966A016D0CB0E /* EgoeraTonuaApp.swift in Sources */,
 				E5D80B14B8F8564314768545 /* HomeView.swift in Sources */,
 				954A5471ECA402B5BD08A64B /* ProfileStore.swift in Sources */,
 			);
@@ -191,7 +191,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = egoraTonua;
+				INFOPLIST_KEY_CFBundleDisplayName = egoeraTonua;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -199,7 +199,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.pobmelat.contexto;
-				PRODUCT_NAME = egoraTonua;
+				PRODUCT_NAME = egoeraTonua;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -276,7 +276,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = egoraTonua;
+				INFOPLIST_KEY_CFBundleDisplayName = egoeraTonua;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -284,7 +284,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.pobmelat.contexto;
-				PRODUCT_NAME = egoraTonua;
+				PRODUCT_NAME = egoeraTonua;
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -294,7 +294,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoraTonua" */ = {
+		76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoeraTonua" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9FBAC7DBC2540E5095AC1CBA /* Debug */,
@@ -303,7 +303,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoraTonua" */ = {
+		9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoeraTonua" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3FE4CB2283DB77294D4C2981 /* Debug */,

@@ -23,7 +23,7 @@ struct HomeView: View {
                 .padding()
             }
             .background(Color(uiColor: .systemGroupedBackground))
-            .navigationTitle("egoraTonua")
+            .navigationTitle("egoeraTonua")
             .toolbar {
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     Menu {
@@ -173,7 +173,7 @@ struct HomeView: View {
 
     private var limitsCard: some View {
         Label {
-            Text("Atajos detecta los disparadores y ejecuta los cambios. egoraTonua guarda perfiles y ofrece una acción dinámica para que puedas seleccionarlos desde Atajos.")
+            Text("Atajos detecta los disparadores y ejecuta los cambios. egoeraTonua guarda perfiles y ofrece una acción dinámica para que puedas seleccionarlos desde Atajos.")
                 .font(.footnote)
         } icon: {
             Image(systemName: "info.circle.fill")
@@ -267,7 +267,7 @@ private struct ProfileSetupView: View {
                 }
                 Section(tr(language, "Atajo asociado", "Lotutako lasterbidea", "Linked shortcut")) {
                     if shortcutNames.isEmpty {
-                        Text(tr(language, "Aún no hay una lista. Ejecuta el atajo auxiliar que envía tus nombres a egoraTonua.", "Oraindik ez dago zerrendarik. Exekutatu zure lasterbideen izenak egoraTonua-ra bidaltzen dituen laguntza-lasterbidea.", "There is no list yet. Run the helper shortcut that sends your shortcut names to egoraTonua."))
+                        Text(tr(language, "Aún no hay una lista. Ejecuta el atajo auxiliar que envía tus nombres a egoeraTonua.", "Oraindik ez dago zerrendarik. Exekutatu zure lasterbideen izenak egoeraTonua-ra bidaltzen dituen laguntza-lasterbidea.", "There is no list yet. Run the helper shortcut that sends your shortcut names to egoeraTonua."))
                             .font(.footnote)
                     } else {
                         Picker(tr(language, "Elegir atajo", "Aukeratu lasterbidea", "Choose shortcut"), selection: shortcut) {
@@ -392,10 +392,10 @@ private struct AutomationGuideView: View {
                     } else {
                         instruction(4, "La captura no muestra un valor de Media para esta regla; no he inventado uno.")
                     }
-                    instruction(5, "Añade «egoraTonua → Activar perfil» y selecciona \(localizedProfileName(profile, language: language)), para actualizar el perfil visible en la app.")
+                    instruction(5, "Añade «egoeraTonua → Activar perfil» y selecciona \(localizedProfileName(profile, language: language)), para actualizar el perfil visible en la app.")
                 }
                 Section(tr(language, "Qué hace cada parte", "Zer egiten du atal bakoitzak", "What each part does")) {
-                    Text("Atajos puede activar automatizaciones por ubicación, Wi‑Fi y Bluetooth. Set Focus activa el indicador de iOS, Set Volume aplica el sonido y egoraTonua marca el perfil elegido.")
+                    Text("Atajos puede activar automatizaciones por ubicación, Wi‑Fi y Bluetooth. Set Focus activa el indicador de iOS, Set Volume aplica el sonido y egoeraTonua marca el perfil elegido.")
                     Text("La app guarda perfiles y los expone a Atajos, pero iOS requiere crear y autorizar cada automatización desde Atajos.")
                 }
                 Section {

@@ -1,4 +1,4 @@
-# egoraTonua
+# egoeraTonua
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
@@ -16,6 +16,6 @@ Lasterbideak aplikazioak aplikatzen ditu bolumen-aldaketak eta Kontzentrazio mod
 
 1. Instalatu [XcodeGen](https://github.com/yonaskolb/XcodeGen), oraindik ez baduzu.
 2. Karpeta honetatik, exekutatu `xcodegen generate`.
-3. Ireki `egoraTonua.xcodeproj`, hautatu sinadura-taldea **Signing & Capabilities** atalean eta exekutatu aplikazioa iOS 17 edo berriagoa duen iPhone batean.
+3. Ireki `egoeraTonua.xcodeproj`, hautatu sinadura-taldea **Signing & Capabilities** atalean eta exekutatu aplikazioa iOS 17 edo berriagoa duen iPhone batean.
 
 Aplikazioaren ikonoa `Sources/Assets.xcassets/AppIcon.appiconset` karpetan dago.

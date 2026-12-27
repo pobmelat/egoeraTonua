@@ -1,4 +1,4 @@
-# egoraTonua
+# egoeraTonua
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
@@ -16,6 +16,6 @@ Shortcuts applies the volume changes and activates Focus. iOS does not let the a
 
 1. Install [XcodeGen](https://github.com/yonaskolb/XcodeGen) if needed.
 2. From this folder, run `xcodegen generate`.
-3. Open `egoraTonua.xcodeproj`, select a signing team in **Signing & Capabilities**, and run the app on an iPhone with iOS 17 or later.
+3. Open `egoeraTonua.xcodeproj`, select a signing team in **Signing & Capabilities**, and run the app on an iPhone with iOS 17 or later.
 
 The app icon is in `Sources/Assets.xcassets/AppIcon.appiconset`.

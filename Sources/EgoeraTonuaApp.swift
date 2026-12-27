@@ -2,7 +2,7 @@ import AppIntents
 import SwiftUI
 
 @main
-struct EgoraTonuaApp: App {
+struct EgoeraTonuaApp: App {
     @StateObject private var store = ProfileStore.shared
 
     var body: some Scene {
@@ -43,8 +43,8 @@ struct SoundProfileEntityQuery: EntityQuery {
 }
 
 struct ActivateProfileIntent: AppIntent {
-    static var title: LocalizedStringResource = "Activar perfil de egoraTonua"
-    static var description = IntentDescription("Actualiza el perfil visible en egoraTonua. En la misma automatización, añade Set Focus y Set Volume para cambiar Focus y niveles de sonido.")
+    static var title: LocalizedStringResource = "Activar perfil de egoeraTonua"
+    static var description = IntentDescription("Actualiza el perfil visible en egoeraTonua. En la misma automatización, añade Set Focus y Set Volume para cambiar Focus y niveles de sonido.")
     static var openAppWhenRun = false
 
     @Parameter(title: "Perfil") var profile: SoundProfileEntity
@@ -63,7 +63,7 @@ struct ActivateProfileIntent: AppIntent {
 
 struct ImportShortcutNamesIntent: AppIntent {
     static var title: LocalizedStringResource = "Actualizar lista de atajos"
-    static var description = IntentDescription("Guarda los nombres enviados desde Atajos para elegir uno en egoraTonua.")
+    static var description = IntentDescription("Guarda los nombres enviados desde Atajos para elegir uno en egoeraTonua.")
     @Parameter(title: "Nombres", description: "Un nombre de atajo por línea.") var names: String
 
     func perform() async throws -> some IntentResult {

@@ -1,4 +1,4 @@
-# egoraTonua
+# egoeraTonua
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
@@ -16,6 +16,6 @@ Atajos aplica los cambios de volumen y activa Concentración. iOS no permite que
 
 1. Instala [XcodeGen](https://github.com/yonaskolb/XcodeGen) si aún no lo tienes.
 2. Desde esta carpeta, ejecuta `xcodegen generate`.
-3. Abre `egoraTonua.xcodeproj`, selecciona el equipo de firma en **Signing & Capabilities** y ejecuta la app en un iPhone con iOS 17 o posterior.
+3. Abre `egoeraTonua.xcodeproj`, selecciona el equipo de firma en **Signing & Capabilities** y ejecuta la app en un iPhone con iOS 17 o posterior.
 
 El icono de la app está en `Sources/Assets.xcassets/AppIcon.appiconset`.
