@@ -2,7 +2,7 @@
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
-![egoeraTonua app icon](Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png)
+<img src="Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="egoeraTonua app icon" width="128">
 
 iPhonerako soinu-profilak. Profil bakoitzean tonua, alertak eta multimedia-mailak gorde daitezke. Aplikazioak profil-mailak Lasterbideetara App Intents bidez eskaintzen ditu.
 

@@ -2,7 +2,7 @@
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
-![egoeraTonua app icon](Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png)
+<img src="Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="egoeraTonua app icon" width="128">
 
 Sound profiles for iPhone. Save ringtone, alert, and media levels per profile. The app exposes those levels to Shortcuts through App Intents.
 

@@ -2,7 +2,7 @@
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
-![egoeraTonua app icon](Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png)
+<img src="Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="egoeraTonua app icon" width="128">
 
 Perfiles de sonido para iPhone. Guarda niveles de timbre, alertas y multimedia en cada perfil. La app ofrece esos niveles a Atajos mediante App Intents.
 
