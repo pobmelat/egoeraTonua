@@ -227,12 +227,6 @@ private struct ProfileSetupView: View {
             .sorted { $0.localizedStandardCompare($1) == .orderedAscending }
     }
 
-    private var trigger: Binding<String> {
-        Binding(get: { profile.triggerType ?? "Llegada" }, set: { profile.triggerType = $0 })
-    }
-    private var detail: Binding<String> {
-        Binding(get: { profile.triggerDetail ?? "" }, set: { profile.triggerDetail = $0 })
-    }
     private var shortcut: Binding<String> {
         Binding(get: { profile.shortcutName ?? "" }, set: { profile.shortcutName = $0 })
     }
@@ -245,16 +239,6 @@ private struct ProfileSetupView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section(language == "eu" ? "Aktibazio automatikoa" : language == "en" ? "Automatic activation" : "Activación automática") {
-                    Picker(tr(language, "Cuando", "Noiz", "When"), selection: trigger) {
-                        Text(language == "eu" ? "Leku batera iritsi" : language == "en" ? "Arrive at a place" : "Llegada a un lugar").tag("Llegada")
-                        Text(language == "eu" ? "Lekutik irten" : language == "en" ? "Leave a place" : "Salida de un lugar").tag("Salida")
-                        Text(language == "eu" ? "Wi‑Fi konektatzean" : language == "en" ? "Connect to Wi‑Fi" : "Conectar Wi‑Fi").tag("Wi-Fi")
-                        Text(language == "eu" ? "Bluetooth konektatzean" : language == "en" ? "Connect to Bluetooth" : "Conectar Bluetooth").tag("Bluetooth")
-                    }
-                    TextField(tr(language, "Lugar, red o dispositivo", "Lekua, sarea edo gailua", "Place, network, or device"), text: detail)
-                    Text(tr(language, "Esta información es una referencia. Selecciona también el lugar, red o dispositivo en Atajos.", "Informazio hau erreferentzia da. Hautatu lekua, sarea edo gailua Lasterbideak aplikazioan ere.", "This is a reference. Also select the place, network, or device in Shortcuts.")).font(.footnote)
-                }
                 Section(language == "eu" ? "Mailak" : language == "en" ? "Levels" : "Niveles") {
                     LevelRow(title: language == "eu" ? "Tonua" : language == "en" ? "Ringtone" : "Timbre", symbol: "phone.fill", value: level(\.ringtone))
                     LevelRow(title: "Alertas", symbol: "bell.fill", value: level(\.alerts))
@@ -288,10 +272,6 @@ private struct ProfileSetupView: View {
                         components.queryItems = [URLQueryItem(name: "name", value: profile.shortcutName ?? "")]
                         if let url = components.url { openURL(url) }
                     }.disabled((profile.shortcutName ?? "").trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                    Button(tr(language, "Guardar y crear atajo", "Gorde eta sortu lasterbidea", "Save and create shortcut")) {
-                        store.update(profile)
-                        openURL(URL(string: "shortcuts://create-shortcut")!)
-                    }
                     Text(tr(language, "En Atajos: añade «Obtener volumen del perfil» para cada canal y usa su resultado como variable en la acción Set Volume correspondiente. Añade «Activar perfil» y Set Focus para activar el Focus elegido. Configura la automatización y el disparador en Atajos.", "Lasterbideak-en: gehitu «Obtener volumen del perfil» kanal bakoitzerako eta erabili emaitza Set Volume ekintzan. Gehitu «Activar perfil» eta Set Focus aukeratutako Focus aktibatzeko. Konfiguratu automatizazioa eta abiarazlea Lasterbideak-en.", "In Shortcuts: add “Get Profile Volume” for each channel and use its result in the matching Set Volume action. Add “Activate Profile” and Set Focus to turn on the chosen Focus. Configure the automation trigger in Shortcuts.")).font(.footnote)
                 }
             }
@@ -430,11 +410,11 @@ private struct AutomationGuideView: View {
         let en: String
         switch profile.id {
         case "home":
-            es = "Al llegar a Calle San Andrés, 4 o a Urbieta Kalea, 64."; eu = "Calle San Andrés, 4 edo Urbieta Kalea, 64 helbidera iristean."; en = "When arriving at Calle San Andrés, 4 or Urbieta Kalea, 64."
+            es = "Configura la llegada a Casa en Atajos."; eu = "Konfiguratu Etxera iristeko abiarazlea Lasterbideak-en."; en = "Set an arrival trigger for Home in Shortcuts."
         case "work":
-            es = "Al llegar a Work."; eu = "Work-era iristean."; en = "When arriving at Work."
+            es = "Configura la llegada al Trabajo en Atajos."; eu = "Konfiguratu Lanera iristeko abiarazlea Lasterbideak-en."; en = "Set an arrival trigger for Work in Shortcuts."
         case "street":
-            es = "Al salir de Work, Calle San Andrés, 4 o Paseo de García el de Nájera, 6."; eu = "Work, Calle San Andrés, 4 edo Paseo de García el de Nájera, 6 lekutik irtetean."; en = "When leaving Work, Calle San Andrés, 4, or Paseo de García el de Nájera, 6."
+            es = "Configura la salida en Atajos."; eu = "Konfiguratu irteerako abiarazlea Lasterbideak-en."; en = "Set a leave trigger in Shortcuts."
         default:
             es = "Configura un disparador de ubicación, Wi‑Fi o Bluetooth en Atajos."; eu = "Konfiguratu kokapen, Wi‑Fi edo Bluetooth abiarazle bat Lasterbideak-en."; en = "Set a location, Wi-Fi, or Bluetooth trigger in Shortcuts."
         }

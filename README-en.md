@@ -2,20 +2,41 @@
 
 [Euskara](README.md) · [English](README-en.md) · [Castellano](README-es.md)
 
-Location-based sound profiles for iPhone. Save ringtone, alert, and media volume levels for profiles such as Home, Work, and Out, and expose them to Shortcuts through App Intents.
+![egoeraTonua app icon](Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png)
 
-## What it does
+Sound profiles for iPhone. Save ringtone, alert, and media levels per profile. The app exposes those levels to Shortcuts through App Intents.
 
-- Create profiles and adjust ringtone, alerts/system sounds, and media levels.
-- Save the active profile and provide Shortcuts actions to activate a profile or retrieve a saved level for each channel.
-- Help associate profiles with automations triggered by location, Wi-Fi, or Bluetooth, and with a Focus mode.
+## What the app does
 
-Shortcuts applies the volume changes and activates Focus. iOS does not let the app create these automations directly; they must be configured and authorized in Shortcuts.
+- Creates profiles and stores their sound levels.
+- The “Get Profile Volume” action returns a channel level so a Shortcut can pass it to Set Volume.
+- The “Activate Profile” action updates which profile is marked active in the app. It does not by itself change iOS volume or Focus.
+
+## What the Shortcut does
+
+A personal automation you create in Shortcuts can use location, Wi‑Fi, or Bluetooth as its trigger. Inside the Shortcut, connect each “Get Profile Volume” result to the matching Set Volume action and optionally add Set Focus. You must configure the trigger and actions in Shortcuts; egoeraTonua cannot create them automatically.
+
+Example outline:
+
+```text
+Automation: arrive at Home
+Get Profile Volume (Home, Media) → Set Volume (Media)
+Get Profile Volume (Home, Ringtone) → Set Volume (Ringtone)
+Get Profile Volume (Home, Alerts) → Set Volume (Alerts & System Sounds)
+Set Focus: Home → On
+Activate Profile: Home
+```
+
+Place each Get Profile Volume action before the Set Volume action that uses its result. The Shortcut reads the current level from the app each time it runs.
+
+## Sharing a `.shortcut` file
+
+Shortcuts can export a `.shortcut` file from the shortcut editor using the name menu and **Export File**. Before adding one to Git, remove private locations and account-specific data and check which permissions it requests when imported. This is not Swift source code, and Apple does not publish the file structure as a supported source format. The outline above is human-readable documentation, not an importable shortcut file.
 
 ## Open in Xcode
 
 1. Install [XcodeGen](https://github.com/yonaskolb/XcodeGen) if needed.
-2. From this folder, run `xcodegen generate`.
-3. Open `egoeraTonua.xcodeproj`, select a signing team in **Signing & Capabilities**, and run the app on an iPhone with iOS 17 or later.
+2. Run `xcodegen generate` from the project folder.
+3. Open `egoeraTonua.xcodeproj`, select a signing team in **Signing & Capabilities**, and run on an iPhone with iOS 17 or later.
 
 The app icon is in `Sources/Assets.xcassets/AppIcon.appiconset`.

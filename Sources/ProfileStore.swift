@@ -8,8 +8,6 @@ struct SoundProfile: Identifiable, Codable, Equatable {
     var ringtone: Int
     var alerts: Int
     var media: Int?
-    var triggerType: String? = nil
-    var triggerDetail: String? = nil
     var shortcutName: String? = nil
 
     static let defaults: [SoundProfile] = [

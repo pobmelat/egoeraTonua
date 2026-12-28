@@ -7,57 +7,57 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		954A5471ECA402B5BD08A64B /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */; };
-		A9961767A66966A016D0CB0E /* EgoeraTonuaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */; };
-		E5D80B14B8F8564314768545 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81DCE41939D1E214885384CA /* HomeView.swift */; };
-		EB12A6764DBE80BF50D85797 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */; };
+		4A236551D12EAC847959F999 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 26197B3D5915807CACAD4360 /* Assets.xcassets */; };
+		57A74B54125E465B0F804333 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 458AE448274667C2F71125B1 /* ProfileStore.swift */; };
+		D59021E931FDBA67E6B353B6 /* EgoeraTonuaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 888B010522EDED76FA3C6EEE /* EgoeraTonuaApp.swift */; };
+		EBDC7839CC31064FF0CF7018 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604E16EE33A7F5FA3FF2B467 /* HomeView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
-		69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		77E3A8D12279215B00D33D0A /* egoeraTonua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = egoeraTonua.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		81DCE41939D1E214885384CA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
-		F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EgoeraTonuaApp.swift; sourceTree = "<group>"; };
+		26197B3D5915807CACAD4360 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		458AE448274667C2F71125B1 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		604E16EE33A7F5FA3FF2B467 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		888B010522EDED76FA3C6EEE /* EgoeraTonuaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EgoeraTonuaApp.swift; sourceTree = "<group>"; };
+		9D8B7E4D9C0D85BF6B1F403A /* egoeraTonua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = egoeraTonua.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		6483E838F5FE43263C36CAED /* Products */ = {
+		296491F89E0CB50A7042552C /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				77E3A8D12279215B00D33D0A /* egoeraTonua.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		68F82337A43C7B530A28CF68 /* Sources */ = {
-			isa = PBXGroup;
-			children = (
-				69B6A5A3DBFE2DEB7D2C9852 /* Assets.xcassets */,
-				F66490AF0FCF635532C734C5 /* EgoeraTonuaApp.swift */,
-				81DCE41939D1E214885384CA /* HomeView.swift */,
-				3C2D7205D22E3B1F159CCD44 /* ProfileStore.swift */,
+				26197B3D5915807CACAD4360 /* Assets.xcassets */,
+				888B010522EDED76FA3C6EEE /* EgoeraTonuaApp.swift */,
+				604E16EE33A7F5FA3FF2B467 /* HomeView.swift */,
+				458AE448274667C2F71125B1 /* ProfileStore.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
 		};
-		8A771DB88941E037637055FD = {
+		73560FE1644F8DB9E317F569 = {
 			isa = PBXGroup;
 			children = (
-				68F82337A43C7B530A28CF68 /* Sources */,
-				6483E838F5FE43263C36CAED /* Products */,
+				296491F89E0CB50A7042552C /* Sources */,
+				87D90EC21087ECD9EB9999EF /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		87D90EC21087ECD9EB9999EF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D8B7E4D9C0D85BF6B1F403A /* egoeraTonua.app */,
+			);
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		44BF886472C97463CEBB8CBC /* egoeraTonua */ = {
+		39369833E58E4F6C69F5B78F /* egoeraTonua */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoeraTonua" */;
+			buildConfigurationList = A7479746CAF9AB3CFAD16BA2 /* Build configuration list for PBXNativeTarget "egoeraTonua" */;
 			buildPhases = (
-				C43BDBD47CC8E746072AFBA5 /* Sources */,
-				006BB0E515272B4C2FDA8750 /* Resources */,
+				A14F1878851A2053A161A0D5 /* Sources */,
+				7D633D6B3995C25D6C2E936D /* Resources */,
 			);
 			buildRules = (
 			);
@@ -67,68 +67,91 @@
 			packageProductDependencies = (
 			);
 			productName = egoeraTonua;
-			productReference = 77E3A8D12279215B00D33D0A /* egoeraTonua.app */;
+			productReference = 9D8B7E4D9C0D85BF6B1F403A /* egoeraTonua.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A648543BEF0267105EE7B4E6 /* Project object */ = {
+		0E49476B6673F9A2774148C8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					44BF886472C97463CEBB8CBC = {
+					39369833E58E4F6C69F5B78F = {
 						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = 76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoeraTonua" */;
+			buildConfigurationList = 714CC5E3E46F45A1A52016EF /* Build configuration list for PBXProject "egoeraTonua 2" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
 			);
-			mainGroup = 8A771DB88941E037637055FD;
+			mainGroup = 73560FE1644F8DB9E317F569;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 6483E838F5FE43263C36CAED /* Products */;
+			productRefGroup = 87D90EC21087ECD9EB9999EF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				44BF886472C97463CEBB8CBC /* egoeraTonua */,
+				39369833E58E4F6C69F5B78F /* egoeraTonua */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		006BB0E515272B4C2FDA8750 /* Resources */ = {
+		7D633D6B3995C25D6C2E936D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EB12A6764DBE80BF50D85797 /* Assets.xcassets in Resources */,
+				4A236551D12EAC847959F999 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		C43BDBD47CC8E746072AFBA5 /* Sources */ = {
+		A14F1878851A2053A161A0D5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A9961767A66966A016D0CB0E /* EgoeraTonuaApp.swift in Sources */,
-				E5D80B14B8F8564314768545 /* HomeView.swift in Sources */,
-				954A5471ECA402B5BD08A64B /* ProfileStore.swift in Sources */,
+				D59021E931FDBA67E6B353B6 /* EgoeraTonuaApp.swift in Sources */,
+				EBDC7839CC31064FF0CF7018 /* HomeView.swift in Sources */,
+				57A74B54125E465B0F804333 /* ProfileStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		2FEC0E231099A2C3F6E01863 /* Release */ = {
+		267A9559DD6650432BF04048 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 655475F8J4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = egoeraTonua;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.pobmelat.contexto;
+				PRODUCT_NAME = egoeraTonua;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4E50944BBCD6065CC4157757 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -184,29 +207,7 @@
 			};
 			name = Release;
 		};
-		3FE4CB2283DB77294D4C2981 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = egoeraTonua;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = org.pobmelat.contexto;
-				PRODUCT_NAME = egoeraTonua;
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		9FBAC7DBC2540E5095AC1CBA /* Debug */ = {
+		81423D3FACB3BEF75F20068A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -269,12 +270,13 @@
 			};
 			name = Debug;
 		};
-		BD86F23C5AB79D9C0C468F8A /* Release */ = {
+		9458553A6AAA370F2B28B9DB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 655475F8J4;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = egoeraTonua;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -289,30 +291,30 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
-			name = Release;
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		76736283D7F4EB41659D16C5 /* Build configuration list for PBXProject "egoeraTonua" */ = {
+		714CC5E3E46F45A1A52016EF /* Build configuration list for PBXProject "egoeraTonua 2" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9FBAC7DBC2540E5095AC1CBA /* Debug */,
-				2FEC0E231099A2C3F6E01863 /* Release */,
+				81423D3FACB3BEF75F20068A /* Debug */,
+				4E50944BBCD6065CC4157757 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		9C2921F5DE6B5B00D57A8087 /* Build configuration list for PBXNativeTarget "egoeraTonua" */ = {
+		A7479746CAF9AB3CFAD16BA2 /* Build configuration list for PBXNativeTarget "egoeraTonua" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3FE4CB2283DB77294D4C2981 /* Debug */,
-				BD86F23C5AB79D9C0C468F8A /* Release */,
+				9458553A6AAA370F2B28B9DB /* Debug */,
+				267A9559DD6650432BF04048 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = A648543BEF0267105EE7B4E6 /* Project object */;
+	rootObject = 0E49476B6673F9A2774148C8 /* Project object */;
 }
